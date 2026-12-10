@@ -1,5 +1,11 @@
 # Motorsense
 
+Integrantes
+- Espinoza Quispe Anthony
+- Albornoz Tamayo Gian Carlos
+- Palomino Ccopa Khevyn Jahir
+- Mendoza Sanchez Jose Fabian
+
 **El proyecto consiste en desarrollar un sistema de monitoreo y mantenimiento predictivo para motores eléctricos monofásicos de corriente alterna (AC). Su finalidad es detectar posibles fallas antes de que estas provoquen una avería o detengan el funcionamiento del motor. Para ello, utiliza tres sensores que miden continuamente la vibración, la temperatura y la corriente eléctrica consumida por el motor. Los datos obtenidos son enviados a un ESP32, que se encarga de procesarlos y evaluar las condiciones de funcionamiento. Mediante umbrales de seguridad, identifica estados normales, de advertencia y críticos. 
 
 [![CI](https://github.com/lohitashva2004-netizen/context-aware-predictive-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/lohitashva2004-netizen/context-aware-predictive-maintenance/actions)
