@@ -29,3 +29,18 @@ Además, transmite las mediciones mediante Wi-Fi hacia una plataforma de monitor
 .El ESP32 procesa las mediciones cada 2 segundos y determina si el motor se encuentra en estado normal, de advertencia o crítico. También  envía los datos mediante Wi-Fi a un panel de monitoreo desarrollado en Python.
 
 .En este panel se utilizan algoritmos de aprendizaje automático para clasificar las condiciones del motor y analizar la tendencia de las mediciones, permitiendo proyectar su comportamiento aproximadamente 20 segundos hacia el futuro. Si se detecta una condición anormal, el sistema activa alertas mediante LEDs, buzzer y una pantalla LCD.
+
+## Monitoreo de variables
+
+CÓMO SE ADQUIEREN, PROCESAN Y ANALIZAN LAS SEÑALES DE LOS SENSORES PARA IDENTIFICAR CONDICIONES ANORMALES Y PREDECIR POSIBLES FALLAS. EN LA PRÁCTICA EXPERIMENTAL, LA ADQUISICIÓN DE DATOS SE DIVIDE EN CUATRO MAGNITUDES CRÍTICAS:
+
+- VIBRACIÓN MECÁNICA (SENSOR SW420): REGISTRO DEL NÚMERO DE PULSOS DE VIBRACIÓN GENERADOS POR EL MOTOR EN VENTANAS DE 2 SEGUNDOS. PERMITE IDENTIFICAR ALTERACIONES MECÁNICAS Y POSIBLES PERTURBACIONES EN LOS RODAMIENTOS.
+- TEMPERATURA DEL MOTOR (SENSOR LM35): MEDICIÓN DE LA TEMPERATURA DE LA CARCASA DEL MOTOR EN GRADOS CELSIUS (°C), MEDIANTE UNA SEÑAL ANALÓGICA CON UNA SENSIBILIDAD DE 10 mV/°C. PERMITE DETECTAR ELEVACIONES TÉRMICAS ANORMALES.
+- CORRIENTE ELÉCTRICA (SENSOR ACS712): MEDICIÓN DE LA CORRIENTE CONSUMIDA POR EL MOTOR EN AMPERIOS (A), MEDIANTE UNA SEÑAL ANALÓGICA ADAPTADA AL RANGO DE ENTRADA DEL ESP32. PERMITE IDENTIFICAR SOBRECARGAS Y CAMBIOS EN EL CONSUMO ELÉCTRICO.
+- PREDICCIÓN DEL ESTADO Y TENDENCIA DEL MOTOR: PROCESAMIENTO DE LAS LECTURAS MEDIANTE UN MODELO RANDOM FOREST DE 100 ÁRBOLES Y REGRESIÓN LINEAL POR MÍNIMOS CUADRADOS. SE PROYECTAN 10 PASOS FUTUROS (APROXIMADAMENTE 20 SEGUNDOS) PARA IDENTIFICAR CONDICIONES NORMALES, DE ADVERTENCIA O CRÍTICAS.
+
+![Three-layer architecture](context-aware-predictive-maintenance/docs/images/fig01_system_architecture.jpg)
+
+```
+
+
