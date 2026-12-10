@@ -62,14 +62,14 @@ Flujo de operacion:
 
 | Componentes | Cantidad / especificación consignada | Propósito |
 |---|---|
-| ESP32 | 1 UNIDAD | Control y comunicación inalámbrica. |
-| SW420 | 1 SENSOR | Detección de vibración mediante pulsos. |
-| LM35 | 1 SENSIOR | Medición de temperatura. |
-| ACS712 | Versión 5A | Medición de corriente. |
-| LCD 16×2 con FC | 1 pantalla | Visualización local. |
-| LEDs | 1 verde, 1 amarillo, 1 rojo | Indicación de estados. |
-| Buzzer piezoeléctrico | 1 unidad | Alarma sonora. |
-| Resistencias | 10 kΩ, 20 kΩ, 220 Ω y 330 Ω | Acondicionamiento y limitación de corriente. |
-| Protoboard y jumpers | Varios | Montaje experimental. |
-| Motor AC | 220 V, 1 A (según presentación) | Equipo bajo observación. |
-| Cautin, pasta y estaño | Herramientas de montaje | Conexiones y soldadura. |
+| ESP32 | 1 UNIDAD | Control y comunicación inalámbrica |
+| SW420 | 1 SENSOR | Detección de vibración mediante pulsos |
+| LM35 | 1 SENSIOR | Medición de temperatura |
+| ACS712 | Versión 5A | Medición de corriente |
+| LCD 16×2 con FC | 1 pantalla | Visualización local |
+| LEDs | 1 verde, 1 amarillo, 1 rojo | Indicación de estados |
+| Buzzer piezoeléctrico | 1 unidad | Alarma sonora |
+| Resistencias | 10 kΩ, 20 kΩ, 220 Ω y 330 Ω | Acondicionamiento y limitación de corriente |
+| Protoboard y jumpers | Varios | Montaje experimental |
+| Motor AC | 220 V, 1 A (según presentación) | Equipo bajo observación |
+| Cautin, pasta y estaño | Herramientas de montaje | Conexiones y soldadura |
