@@ -1,3 +1,3 @@
-# Context-Aware Motorsense
+# Motorsense
 
 **El proyecto consiste en desarrollar un sistema de monitoreo y mantenimiento predictivo para motores eléctricos monofásicos de corriente alterna (AC). Su finalidad es detectar posibles fallas antes de que estas provoquen una avería o detengan el funcionamiento del motor. Para ello, utiliza tres sensores que miden continuamente la vibración, la temperatura y la corriente eléctrica consumida por el motor. Los datos obtenidos son enviados a un ESP32, que se encarga de procesarlos y evaluar las condiciones de funcionamiento. Mediante umbrales de seguridad, identifica estados normales, de advertencia y críticos. Además, transmite las mediciones mediante Wi-Fi hacia una plataforma de monitoreo que utiliza inteligencia artificial y algoritmos de aprendizaje automático. De esta manera, el sistema permite supervisar el estado del motor, reconocer comportamientos anormales y anticipar posibles fallas.**
