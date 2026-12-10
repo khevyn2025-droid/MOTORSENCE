@@ -1,6 +1,13 @@
 # Motorsense
 
-**El proyecto consiste en desarrollar un sistema de monitoreo y mantenimiento predictivo para motores eléctricos monofásicos de corriente alterna (AC). Su finalidad es detectar posibles fallas antes de que estas provoquen una avería o detengan el funcionamiento del motor. Para ello, utiliza tres sensores que miden continuamente la vibración, la temperatura y la corriente eléctrica consumida por el motor. Los datos obtenidos son enviados a un ESP32, que se encarga de procesarlos y evaluar las condiciones de funcionamiento. Mediante umbrales de seguridad, identifica estados normales, de advertencia y críticos. Además, transmite las mediciones mediante Wi-Fi hacia una plataforma de monitoreo que utiliza inteligencia artificial y algoritmos de aprendizaje automático. De esta manera, el sistema permite supervisar el estado del motor, reconocer comportamientos anormales y anticipar posibles fallas.**
+**El proyecto consiste en desarrollar un sistema de monitoreo y mantenimiento predictivo para motores eléctricos monofásicos de corriente alterna (AC). Su finalidad es detectar posibles fallas antes de que estas provoquen una avería o detengan el funcionamiento del motor. Para ello, utiliza tres sensores que miden continuamente la vibración, la temperatura y la corriente eléctrica consumida por el motor. Los datos obtenidos son enviados a un ESP32, que se encarga de procesarlos y evaluar las condiciones de funcionamiento. Mediante umbrales de seguridad, identifica estados normales, de advertencia y críticos. 
+
+[![CI](https://github.com/lohitashva2004-netizen/context-aware-predictive-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/lohitashva2004-netizen/context-aware-predictive-maintenance/actions)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![ESP32](https://img.shields.io/badge/hardware-ESP32--WROOM--32-red)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+Además, transmite las mediciones mediante Wi-Fi hacia una plataforma de monitoreo que utiliza inteligencia artificial y algoritmos de aprendizaje automático. De esta manera, el sistema permite supervisar el estado del motor, reconocer comportamientos anormales y anticipar posibles fallas.**
 
 <p align="center">
 <img src="context-aware-predictive-maintenance/docs/images/fig03_breadboard_prototype.jpg" width="48%" alt="Breadboard prototype showing T:35.0C I:0.0A Vib:0 Normal on the LCD">
