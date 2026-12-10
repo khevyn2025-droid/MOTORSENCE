@@ -61,7 +61,7 @@ Flujo de operacion:
 ## Materiales y componentes
 
 | Componentes | Cantidad / especificación consignada | Propósito |
-|---|---|
+|---|---|---|
 | ESP32 | 1 UNIDAD | Control y comunicación inalámbrica |
 | SW420 | 1 SENSOR | Detección de vibración mediante pulsos |
 | LM35 | 1 SENSIOR | Medición de temperatura |
