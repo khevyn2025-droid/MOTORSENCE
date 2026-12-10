@@ -73,3 +73,20 @@ Flujo de operacion:
 | Protoboard y jumpers | Varios | Montaje experimental |
 | Motor AC | 220 V, 1 A (según presentación) | Equipo bajo observación |
 | Cautin, pasta y estaño | Herramientas de montaje | Conexiones y soldadura |
+
+## Puntos debiles
+
+- Aislamiento eléctrico y seguridad en 220 V AC: 
+Riesgo de choque eléctrico, sobretensiones y ruido electromagnético (EMI) por conmutación y cargas inductivas y 
+sin buen aislamiento y protección, el ESP32 puede dañarse o registrar mediciones erráticas.
+- Dependencia crítica de Wi-Fi: 
+Cortes o zonas sin señal en planta/taller interrumpen el envío en tiempo real.
+Falta aclarar si existe almacenamiento local temporal (buffer) ante desconexiones.
+- Dependencia crítica de Wi-Fi: 
+Cortes o zonas sin señal en planta/taller interrumpen el envío en tiempo real y la falta aclarar si existe almacenamiento local temporal (buffer) ante desconexiones.
+- Alcance limitado con tres variables: 
+Vibración, temperatura y corriente dan una base útil, pero fallas como desgaste de capacitor, interruptor centrífugo o caídas de tensión pueden solaparse o exigir mayor tasa de muestreo y análisis de frecuencia (FFT).
+- Falta de detalle en el montaje físico y calibración: 
+Un mal acople mecánico del sensor de vibración o medir temperatura ambiente en vez de carcasa/bobinado invalida tanto los umbrales como el entrenamiento.
+
+
