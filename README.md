@@ -48,3 +48,28 @@ CÓMO SE ADQUIEREN, PROCESAN Y ANALIZAN LAS SEÑALES DE LOS SENSORES PARA IDENTI
  ACS712─┘     │  local thresholds                            │  Random Forest + forecast
               └─▶ LCD · LED · buzzer (works offline)         └─ trend indicator
 ```
+Flujo de operacion:
+-	Medición: los sensores registran vibración, temperatura y corriente.
+-	Adquisición: el ESP32 obtiene las señales y organiza las lecturas en ventanas de dos segundos.
+-	Verificación local: las lecturas se comparan con límites configurados.
+-	Clasificación local: se asigna un estado Normal, Warning o Critical.
+-	Notificación local: LCD, LEDs y buzzer informan el estado.
+-	Comunicación: el ESP32 transmite las mediciones por Wi-Fi.
+-	Análisis remoto: el panel Python ejecuta el modelo de clasificación y analiza las tendencias.
+-    Pronóstico: se ajusta una recta a las últimas diez lecturas, se extrapolan diez pasos y se   cxdevalúa el escenario proyectado.
+
+## Materiales y componentes
+
+| Componentes | Cantidad / especificación consignada | Propósito |
+|---|---|
+| ESP32 | 1 UNIDAD | Control y comunicación inalámbrica. |
+| SW420 | 1 SENSOR | Detección de vibración mediante pulsos. |
+| LM35 | 1 SENSIOR | Medición de temperatura. |
+| ACS712 | Versión 5A | Medición de corriente. |
+| LCD 16×2 con FC | 1 pantalla | Visualización local. |
+| LEDs | 1 verde, 1 amarillo, 1 rojo | Indicación de estados. |
+| Buzzer piezoeléctrico | 1 unidad | Alarma sonora. |
+| Resistencias | 10 kΩ, 20 kΩ, 220 Ω y 330 Ω | Acondicionamiento y limitación de corriente. |
+| Protoboard y jumpers | Varios | Montaje experimental. |
+| Motor AC | 220 V, 1 A (según presentación) | Equipo bajo observación. |
+| Cautin, pasta y estaño | Herramientas de montaje | Conexiones y soldadura. |
