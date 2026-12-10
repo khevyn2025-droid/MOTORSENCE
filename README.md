@@ -18,17 +18,17 @@ Además, transmite las mediciones mediante Wi-Fi hacia una plataforma de monitor
 
 ## Funcionamiento
 
-.El sistema trabaja mediante un ESP32 que recibe información de tres sensores instalados en el motor:
+- El sistema trabaja mediante un ESP32 que recibe información de tres sensores instalados en el motor.
 
-.Vibración (SW-420): detecta movimientos y vibraciones anormales que pueden indicar problemas mecánicos.
+- Vibración (SW-420): detecta movimientos y vibraciones anormales que pueden indicar problemas mecánicos.
 
-.Temperatura (LM35): mide el calentamiento de la carcasa del motor para identificar posibles condiciones de sobretemperatura.
+- Temperatura (LM35): mide el calentamiento de la carcasa del motor para identificar posibles condiciones de sobretemperatura.
 
-.Corriente (ACS712): mide el consumo eléctrico y permite reconocer posibles condiciones de sobrecarga.
+- Corriente (ACS712): mide el consumo eléctrico y permite reconocer posibles condiciones de sobrecarga.
 
-.El ESP32 procesa las mediciones cada 2 segundos y determina si el motor se encuentra en estado normal, de advertencia o crítico. También  envía los datos mediante Wi-Fi a un panel de monitoreo desarrollado en Python.
+- El ESP32 procesa las mediciones cada 2 segundos y determina si el motor se encuentra en estado normal, de advertencia o crítico. También  envía los datos mediante Wi-Fi a un panel de monitoreo desarrollado en Python.
 
-.En este panel se utilizan algoritmos de aprendizaje automático para clasificar las condiciones del motor y analizar la tendencia de las mediciones, permitiendo proyectar su comportamiento aproximadamente 20 segundos hacia el futuro. Si se detecta una condición anormal, el sistema activa alertas mediante LEDs, buzzer y una pantalla LCD.
+- En este panel se utilizan algoritmos de aprendizaje automático para clasificar las condiciones del motor y analizar la tendencia de las mediciones, permitiendo proyectar su comportamiento aproximadamente 20 segundos hacia el futuro. Si se detecta una condición anormal, el sistema activa alertas mediante LEDs, buzzer y una pantalla LCD.
 
 ## Monitoreo de variables
 
@@ -43,4 +43,8 @@ CÓMO SE ADQUIEREN, PROCESAN Y ANALIZAN LAS SEÑALES DE LOS SENSORES PARA IDENTI
 
 ```
 
-
+ SW420 ─┐                                                    ┌─ Gauges, trends, alerts
+ LM35  ─┼─▶ ESP32 ──TLS MQTT (8883)──▶ HiveMQ ──WSS (8884)──▶ Dash app on Render
+ ACS712─┘     │  local thresholds                            │  Random Forest + forecast
+              └─▶ LCD · LED · buzzer (works offline)         └─ trend indicator
+```
